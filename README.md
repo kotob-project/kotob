@@ -22,22 +22,19 @@ kotob コマンドが認識されない場合は、以下のディレクトリ�
 ・macOS / Linux: `~/go/bin`
 
 ## バイナリをダウンロードする場合 (Direct Download)
-[Releases](https://github.com/kotob-project/kotob/releases) ページから、ご自身の環境に合った最新の実行ファイルをダウンロードしてください。
+[Releases](https://github.com/kotob-project/kotob/releases) ページから、ご自身の環境に合った最新のアーカイブ（Windows の場合は `.zip`、macOS / Linux の場合は `.tar.gz`）をダウンロードしてください。
 
-1. 実行ファイルの配置:
-ダウンロードしたバイナリ（Windowsの場合は `.exe`）を任意の場所に配置してください。
+1. アーカイブの展開と配置:
+ダウンロードしたアーカイブを展開し、中に入っている実行ファイル `kotob`（Windows の場合は `kotob.exe`）を任意の場所に配置してください。
 例：  
 ・Windows: `%USERPROFILE%\kotob\`  
-・macOS / Linux: `~\kotob\`
+・macOS / Linux: `~/kotob/`
 
 >環境変数 PATH に追加されたディレクトリである必要があります。  
 >PATHの通し方が分からない場合は各自で調べるようお願いします。
 
-2. リネーム
-ファイル名を kotob（Windowsなら kotob.exe）にリネームしてください。
-
-3. 実行権限の付与 (macOS / Linux):
-ダウンロードしたファイルに実行権限がない場合は、以下のコマンドを実行してください。
+2. 実行権限の付与 (macOS / Linux):
+展開した実行ファイルに実行権限がない場合は、以下のコマンドを実行してください。
 ```bash
 chmod +x "kotob"
 ```
@@ -152,10 +149,10 @@ kotobの動作を制御するためのフラグです。
 # ライセンス - License
 
 **Apache License, Version 2.0** の下でライセンスされています。
-全文については [LICENSE](./LICENSE) を参照してください。
+全文については [LICENSE](./LICENSE)、帰属表示については [NOTICE](./NOTICE)、サードパーティライセンス一覧については [THIRD_PARTY_LICENSES.txt](./THIRD_PARTY_LICENSES.txt) を参照してください。
 
 Licensed under the **Apache License, Version 2.0**.
-See [LICENSE](./LICENSE) for the full license text.
+See [LICENSE](./LICENSE) for the full license text, [NOTICE](./NOTICE) for attribution notices, and [THIRD_PARTY_LICENSES.txt](./THIRD_PARTY_LICENSES.txt) for third-party licenses.
 
 # Special Thanks
 

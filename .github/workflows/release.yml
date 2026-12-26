@@ -22,6 +22,22 @@ jobs:
         with:
           go-version: 'stable'
 
+      - name: Install go-licenses
+        run: go install github.com/google/go-licenses@latest
+
+      - name: Check third-party licenses across target OSes
+        run: |
+          for os in linux darwin windows; do
+            echo "Checking licenses for GOOS=$os..."
+            GOOS=$os GOARCH=amd64 go-licenses check . --ignore github.com/kotob-project/kotob --disallowed_types=forbidden,restricted
+          done
+
+      - name: Verify required license files exist
+        run: |
+          test -s LICENSE
+          test -s NOTICE
+          test -s THIRD_PARTY_LICENSES.txt
+
       - name: Run GoReleaser
         uses: goreleaser/goreleaser-action@v6
         with:
