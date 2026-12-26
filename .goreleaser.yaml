@@ -17,11 +17,22 @@ builds:
       - arm64
 
 archives:
-  - format: binary
+  - formats:
+      - tar.gz
+    format_overrides:
+      - goos: windows
+        formats:
+          - zip
     name_template: "{{ .ProjectName }}_{{ .Version }}_{{ .Os }}_{{ .Arch }}"
-    allow_different_binary_count: true
     files:
-      - none*
+      - LICENSE
+      - NOTICE
+      - THIRD_PARTY_LICENSES.txt
+      - README.md
 
 release:
   draft: true
+  extra_files:
+    - glob: ./LICENSE
+    - glob: ./NOTICE
+    - glob: ./THIRD_PARTY_LICENSES.txt
